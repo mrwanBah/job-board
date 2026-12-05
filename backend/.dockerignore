@@ -1,0 +1,17 @@
+target/
+.mvn/wrapper/maven-wrapper.jar
+**/.env
+**/.env.*
+!**/.env.example
+**/*.log
+**/*.log.*
+.git/
+.audit-tools/
+**/.claude
+**/CLAUDE.md
+**/AGENTS.md
+test-results/
+coverage/
+**/*.key
+**/*.p12
+**/*.pfx
